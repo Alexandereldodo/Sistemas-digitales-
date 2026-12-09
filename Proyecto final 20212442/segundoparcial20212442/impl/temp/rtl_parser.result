@@ -1,0 +1,60 @@
+[
+    {
+        "InstFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/main.v",
+        "InstLine": 1,
+        "InstName": "top",
+        "ModuleFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/main.v",
+        "ModuleLine": 1,
+        "ModuleName": "top",
+        "SubInsts": [
+            {
+                "InstFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/main.v",
+                "InstLine": 26,
+                "InstName": "clock_divider",
+                "ModuleFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/clk_div.v",
+                "ModuleLine": 1,
+                "ModuleName": "clock_divider"
+            },
+            {
+                "InstFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/main.v",
+                "InstLine": 33,
+                "InstName": "keypad",
+                "ModuleFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/keypad.v",
+                "ModuleLine": 1,
+                "ModuleName": "keypad"
+            },
+            {
+                "InstFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/main.v",
+                "InstLine": 41,
+                "InstName": "display_mux",
+                "ModuleFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/display_ctrl.v",
+                "ModuleLine": 1,
+                "ModuleName": "display_mux"
+            },
+            {
+                "InstFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/main.v",
+                "InstLine": 48,
+                "InstName": "screen",
+                "ModuleFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/pantalla.v",
+                "ModuleLine": 1,
+                "ModuleName": "screen"
+            },
+            {
+                "InstFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/main.v",
+                "InstLine": 65,
+                "InstName": "servo",
+                "ModuleFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/servo.v",
+                "ModuleLine": 1,
+                "ModuleName": "servo"
+            },
+            {
+                "InstFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/main.v",
+                "InstLine": 71,
+                "InstName": "safe_fsm",
+                "ModuleFile": "C:/Users/alexa/Desktop/segundoparcial20212442/segundoparcial20212442/src/fsm.v",
+                "ModuleLine": 1,
+                "ModuleName": "safe_fsm"
+            }
+        ]
+    }
+]

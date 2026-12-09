@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" T_Register="224(0)" T_Alu="97(0)" T_Lut="392(0)">
+ <SubModule name="clock_divider" Register="84" Alu="78" Lut="45" T_Register="84(84)" T_Alu="78(78)" T_Lut="45(45)"/>
+ <SubModule name="keypad" Register="37" Lut="77" T_Register="37(37)" T_Lut="77(77)"/>
+ <SubModule name="display_mux" Register="14" Lut="41" T_Register="14(14)" T_Lut="41(41)"/>
+ <SubModule name="screen" Register="65" Lut="203" T_Register="65(65)" T_Lut="203(203)"/>
+ <SubModule name="servo" Register="21" Alu="19" Lut="18" T_Register="21(21)" T_Alu="19(19)" T_Lut="18(18)"/>
+ <SubModule name="safe_fsm" Register="3" Lut="8" T_Register="3(3)" T_Lut="8(8)"/>
+</Module>

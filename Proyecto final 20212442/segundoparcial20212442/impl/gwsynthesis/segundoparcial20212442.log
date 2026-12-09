@@ -1,0 +1,37 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\clk_div.v'
+Analyzing Verilog file 'C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\display_ctrl.v'
+Analyzing Verilog file 'C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\fsm.v'
+Analyzing Verilog file 'C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\keypad.v'
+Analyzing Verilog file 'C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\main.v'
+Analyzing Verilog file 'C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\pantalla.v'
+Analyzing Verilog file 'C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\servo.v'
+Compiling module 'top'("C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\main.v":1)
+Compiling module 'clock_divider'("C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\clk_div.v":1)
+Compiling module 'keypad'("C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\keypad.v":1)
+Compiling module 'display_mux'("C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\display_ctrl.v":1)
+Compiling module 'screen'("C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\pantalla.v":1)
+Compiling module 'servo'("C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\servo.v":1)
+WARN  (EX3791) : Expression size 21 truncated to fit in target size 20("C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\servo.v":37)
+Compiling module 'safe_fsm'("C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\fsm.v":1)
+NOTE  (EX0101) : Current top module is "top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\gwsynthesis\segundoparcial20212442.vg" completed
+[100%] Generate report file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\gwsynthesis\segundoparcial20212442_syn.rpt.html" completed
+GowinSynthesis finish

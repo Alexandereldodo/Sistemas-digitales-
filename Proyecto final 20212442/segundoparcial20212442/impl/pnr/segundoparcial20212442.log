@@ -1,0 +1,34 @@
+Reading netlist file: "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\gwsynthesis\segundoparcial20212442.vg"
+Parsing netlist file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\gwsynthesis\segundoparcial20212442.vg" completed
+Processing netlist completed
+Reading constraint file: "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\src\segundoparcial20212442.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+WARN  (TA1132) :  'clk' was determined to be a clock but was not created.
+WARN  (TA1132) :  'clk_out' was determined to be a clock but was not created.
+WARN  (TA1132) :  'clk_display' was determined to be a clock but was not created.
+WARN  (TA1132) :  'clk_1hz' was determined to be a clock but was not created.
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\pnr\segundoparcial20212442.power.html" completed
+Generate file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\pnr\segundoparcial20212442.pin.html" completed
+Generate file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\pnr\segundoparcial20212442.rpt.html" completed
+Generate file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\pnr\segundoparcial20212442.rpt.txt" completed
+Generate file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\pnr\segundoparcial20212442.tr.html" completed
+Generate file "C:\Users\alexa\Desktop\segundoparcial20212442\segundoparcial20212442\impl\pnr\segundoparcial20212442.tr" completed
+Mon Dec  7 19:17:25 2026
+

@@ -1,0 +1,17 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5A-25A" pn="GW5A-LV25MG121NES">gw5a25a-000</Device>
+    <FileList>
+        <File path="src/clk_div.v" type="file.verilog" enable="1"/>
+        <File path="src/display_ctrl.v" type="file.verilog" enable="1"/>
+        <File path="src/fsm.v" type="file.verilog" enable="1"/>
+        <File path="src/keypad.v" type="file.verilog" enable="1"/>
+        <File path="src/main.v" type="file.verilog" enable="1"/>
+        <File path="src/pantalla.v" type="file.verilog" enable="1"/>
+        <File path="src/servo.v" type="file.verilog" enable="1"/>
+        <File path="src/segundoparcial20212442.cst" type="file.cst" enable="1"/>
+    </FileList>
+</Project>
